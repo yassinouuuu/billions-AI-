@@ -1,0 +1,2118 @@
+[
+  {
+    "question": "Am I right in thinking that since you can't help with this kind of issue, you just ignore these messages?<@1094178642562662470>",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Mine is always stuck here anytime I want to prove I’m a human, can anyone help pls?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "How can I link my discord account with billions network?",
+    "answer": "To link your Discord account, open the project website or dashboard, go to Settings or Profile, choose 'Connect Discord', authorize the bot, and confirm the connection."
+  },
+  {
+    "question": "<@570638177401045002> I paid for Billions Premium, but i shows faild, my money gone and Premium not activted what to do?",
+    "answer": "If you purchased a premium badge but it does not appear, wait a few minutes and refresh your account. If the issue continues, contact support with the transaction proof."
+  },
+  {
+    "question": "Hi, I understood that if I am verified on the email account and have the points and the badge I was fine like this, has anything changed? I don't have to connect it to the wallet account which is empty right?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "I'm trying to log in on my billions app through Gmail but its telling me failed to create wallet. What can I do pls?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "Hello Dear Admin;  How can we link our wallet and email in Billions? When I log out of my email-linked account and log back in with my wallet, all my earned points are reset. How can we solve this problem? Thank you",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "moderators?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "May I know wen you paid?",
+    "answer": "<@570638177401045002> I paid for Billions Premium, but i shows faild, my money gone and Premium not activted what to do?"
+  },
+  {
+    "question": "are you on mobile?",
+    "answer": "I couldn't link my email and wallet, please help."
+  },
+  {
+    "question": "Hi <@1015390680463450112> as contract address is also out now.. Still my CV is unchecked for more than 15 days? I have around 80 contents on X and also 50 plus handmade and digital artwork. also 3k messages on discord still no SOG what can i do ?",
+    "answer": "<#1351538386275667988>"
+  },
+  {
+    "question": "How to solve this problem?  When I press the \"continue on this device\" button in photo 1, it suddenly looks like photo 2",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "I linked my wallet when I first registered on the Billions portal, but now both my wallet and email address appear as two separate accounts. What should I do?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "did you try login with email?",
+    "answer": "Hello Billions Support Team,  I am contacting you to restore my old account on Billions Network.    Here are my details:   - Wallet address: 0x49f152359648e4EAaEBCcB3881a83426e46Cb252   - Old DID: did:iden3:billions:main:2Vnsaf8UHRDgj8cTHRxqoS5WqtJir6pPuZE9cFtRBr    I tried connecting my wallet through Mises Browser and MetaMask, but the system created a new DID and account instead of linking to my old one.    Please assist me in reconnecting my old DID to my wallet so I can access my previous account, including all points, Power, and progress.    Thank you for your support."
+  },
+  {
+    "question": "Friends, when we log in with Gmail, the verification is complete and there are points available, but when we log in with our wallet, the verification doesn't show up. Will this be a problem? <@1015390680463450112>",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "Okay, but I don’t see any points there. I logged in via email before. When I accidentally logged in with my wallet, all the information got mixed up. What do you suggest?",
+    "answer": "Uniqueness can only be claimed once, would suggest using the same login with which you've claimed youre credential previously"
+  },
+  {
+    "question": "I only have points on my email account right now, but they're not there when I log in to the other account; the two don't merge. What's the solution? <@1015390680463450112>",
+    "answer": "Try logging out and logging in again. If the problem continues, clear your browser/app cache or try another device."
+  },
+  {
+    "question": "I previously logged in via email; when I check my profile, it says \"via email.\" However, I can't seem to find where to connect a wallet now. Is there any issue?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "Hi, I have badges and points on my verified email account, but not on my wallet account. Am I okay with that?  Why did you tell me a few days ago that everything was fine, but has anything changed now?  Please reply.",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "where can i create ticket ?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Hello support tearm This is a follow-up from my previous post about the same account issue. I originally logged in with Google and then connected my wallet. •  Wallet login: Human Proof and all badges show normally. •  Google login: Uniqueness Human verification fails, and no badges appear at all. Before the recent app update, badges and credentials were visible on Google login as well. Also, recent Social Proof re-verification done on Google login shows up correctly when switching to wallet login (same account confirmed). Additional issue Successfully claimed Tria reward, but when pasting/entering the exact Username in the app/site, it always says “User does not exist” (tried cache clear, reinstall, etc.). Questions 1.  Is there a way to re-link Google account + wallet properly, or restore/show existing badges/credentials (like Human Proof) on Google login? 2.  Any known fix or workaround for the Tria reward Username not being recognized (“User does not exist” error)? Attached screenshots: •  1-3: Wallet login  •  4-5: Google login  Any help or advice would be greatly appreciated! Thanks in advance.",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "Is it possible to attach my wallet to my bill account if yes please how do i go about it please?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "<@1015390680463450112> what can l do ?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "what is this ?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Please tell me what the problem is?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Also, if I'm an OG , do I need to register an account, complete verification, and then link my Discord account? The official documentation doesn't clearly state these requirements",
+    "answer": "Yes, unless NFT holders don't need to verify that they can directly connect their wallets at the time of the airdrop."
+  },
+  {
+    "question": "tell me how can i solve this ?",
+    "answer": "Make sure you use your same old email for the login which you had before"
+  },
+  {
+    "question": "Where can I get it?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "any solution ??",
+    "answer": "I couldn`t claim this Uniqueness badge. its just loading & loading"
+  },
+  {
+    "question": "Please sir, I have tried going through the TPI channels but the results are like this. Please, is there a solution for this?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "<@1073531265095061605>  Will the premium badge help to get extra allocation during tge.... Like extra token allocation??",
+    "answer": "If you purchased a premium badge but it does not appear, wait a few minutes and refresh your account. If the issue continues, contact support with the transaction proof."
+  },
+  {
+    "question": "How many days do I need to wait for the account merge to be approved?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Many people are having trouble with the same issue—is the team not going to address this?",
+    "answer": "Every time I try to verify my Tria username, the system shows the message: \"We couldn't find this username or this reward isn't available for your account.\"  This issue has been happening for months without any fix, even though I already followed the requirements and used the correct code.  can somebody assist me with this?"
+  },
+  {
+    "question": "Can I delete my uniqueness on the 2nd account which mistakenly got verified, so I can proceed my main account which have verified uniqueness also?",
+    "answer": "login with your previous account which you claimed the uniqueness before."
+  },
+  {
+    "question": "Why does the URL (ends with this: 91liB-XD4Z7b) is not working?  This is in relation to account merge",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Wouldn't a driver's license suffice?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "I have registered from both my email and wallet address, previously both used to show the same Power balance. But now when i login saperately from wallet and email id, they both show different Power balance. As we can’t do separate KYC for the same person, what shall i do ?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "Why? I just bought a new phone and logged in then this happened dont know why. I logged in my email which i used to verify uniqueness way back months ago but then i cant open it can you help me or is there a way to recover my account with powers and then everytime i logged in a browser i can log in with no powers and credentials at all but in the app i cannot log in this shows in the app",
+    "answer": "Make sure the app is up to date"
+  },
+  {
+    "question": "Any help to recover my KYC credential before app migration?? Because after the migration i cant do PoU again because system claimed i already claim it on other app.. Which is most likely impossible because i only have 1 account that registered to billions..   <@1015390680463450112>",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "I spent $25 on a voucher but haven't received anything. Could team please give me a refund or provide me with the code? <@1015390680463450112>  My did : iden3:billions:main:2Vs6tg3FhgbFFwftvp9uxboMMPxp4kiBncZY5CGsb9",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Hi everyone, I have a question. I already have the Billion Genesis role, but why isn't the Genesis role section showing up in the app?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "I am eligible ? <@1298115422805295175>",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Have you scam your face before?  <@698879517988749312> have you scan your face before in other account?",
+    "answer": "After new update can’t claim uniqueness. I only have this account"
+  },
+  {
+    "question": "Brother I can't figure out your problem   Is it you already verify your all POU and POH before update And after update your POU asking again ?  Is it ?",
+    "answer": "Yes same acc I use on the migration has start"
+  },
+  {
+    "question": "One of my credentials was revoked. How to update it?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Can anyone send me the link of og role application form",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "What will I do bros? Could this affect my airdrop 😢my power has 43k",
+    "answer": "Then I think it's a bug <@698879517988749312>"
+  },
+  {
+    "question": "Why is it so difficult to verify nfts on vulcan, i have been getting error for over 12hours now, do i still have to wait? Anyone got ideas??",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "Bro can you send me Cv form link?",
+    "answer": "There's no application form for og but you can apply for og role with your cv here <#1474055251223904347>  First of all, you need to get a Real Human role and contribute here"
+  },
+  {
+    "question": "How do I register my power point?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Had more than 10k power. Updated my app and I'm seeing 600 Power. How?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "How to update discord roles in app?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Sir can you check Why I'm not able to grab Real human role? People are getting from just 36 100 msgs but I'm actively contributing here i think i have near 900 to 1k msgs but still not getting, ? Can u help regarding this sir",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "How to see connected wallet?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "I have a question. My account A is logged in with my email and has points, while my account B is logged in with my wallet and has already been verified. Should I use account A as my primary account?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "why after successful complete anyone help this",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "getting this error ??? I used same email address in PC & smartphone then why this error..??!!!!",
+    "answer": "Billions team, please solve my problem. It has been more than two months and I keep getting an error in my uniqueness. I am your early and real user. I don’t know how many times I have requested you to fix this error, but still it hasn’t been fixed till now. Am I not considered to have any value as an old user? Kindly help."
+  },
+  {
+    "question": "What is the total supply of supermask nft",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "do i need to renew this",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "How to renew the proof of humanity",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "I just checked and saw that I lost all my power in the billions app, I had 14000 power and now it’s zero   What could be the issue?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "do i need to renew this?is it will affect for claim  window?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Which profile?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Done bro thanks and now you tell me I m from Pakistan and I didn't get passport yet and can i verified my document on my id card?",
+    "answer": "Pls follow the instructions on the app and check if it's updated."
+  },
+  {
+    "question": "Is there any method I can use to verify my kyc is not accepting passport",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "Plz see this and solve my issue my local id card option not showing to me what i do for verification my self?",
+    "answer": "Done bro thanks and now you tell me I m from Pakistan and I didn't get passport yet and can i verified my document on my id card?"
+  },
+  {
+    "question": "Any Other Option For those Whose Passport is not Nfc ?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "i dont have nfc enabled passport and i am from pakistan in my case there is no other way to verify rather than nfc enabled passport,what should we do?like many are complaining about this.i already completed my tria campaign and verified my self there(done kyc) should that be considered in verfication?",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "I don't know why this keep showing up when i want to claim and it is same account that i have been using, please any help?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "How do I verify these again there is no option. <@1073531265095061605>",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "I completed my agent process but when i open app it does not show any adress near  agent but only - . Do i have to do it again?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Did you verify the agent with the link?",
+    "answer": "I completed my agent process but when i open app it does not show any adress near  agent but only - . Do i have to do it again?"
+  },
+  {
+    "question": "Actually  I accidentally verified my face in an id and I deleted that account and also deleted all the credentials of that account but now I am unable to verify myself in my current account. Can somebody help me regarding that?",
+    "answer": "Hey i am facing this issue"
+  },
+  {
+    "question": "<@1037714669957300275> please how can i get those roles👇 How can i get all this roles? Billions Genesis  Billions supermask Scouter Og  Super OG",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Why i dont have reward registor panel?? help me pls",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Hello,  I can log in to my account using my email and I can see my old Power and progress.  However, when I connect my MetaMask wallet, a new DID is created instead of linking to my existing account.  Old DID: did:iden3:billions:main:2Vnsaf8UHRDgj8cTHRxqoS5WqtJir6pPuZE9cFtRBr  Wallet address: 0x49f152359648e4EAaEBCcB3881a83426e46Cb252  Could you please link this wallet to my existing DID?  Thank you.",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "what is meaning of this",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Hi, I followed the mobile guide to create the Billions agent identity using Termux. The DID was generated successfully, but when I open the pairing URL and login with the same Billions account, it shows **“e.m.verification-case-rejected – identity cannot be verified because uniqueness credential was already claimed.”** I’m using the same account and DID. Could you please help check or reset the verification so I can link my agent identity?",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "anyone ?",
+    "answer": "Hi, I followed the mobile guide to create the Billions agent identity using Termux. The DID was generated successfully, but when I open the pairing URL and login with the same Billions account, it shows **“e.m.verification-case-rejected – identity cannot be verified because uniqueness credential was already claimed.”** I’m using the same account and DID. Could you please help check or reset the verification so I can link my agent identity?"
+  },
+  {
+    "question": "Why I can't claim my badge i have completed all and showing unverified too I have claimed badge long time ago but now showing unverified",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "who to tag here? facing this since yesterday.",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "hi guys should i do kyc on my mobile to get my airdrop or how ccan i claim my power?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "unable to login , I’m I the only one ?",
+    "answer": "Try logging out and logging in again. If the problem continues, clear your browser/app cache or try another device."
+  },
+  {
+    "question": "I don't understand why the mods are placed here.What is their job here?",
+    "answer": "Despite repeated questions, no one could provide a solution.This is really very disappointing and annoying.If the team and the mod don't have a solution, they say i won't bother with it anymore.It is rude to remain silent despite everything.😒"
+  },
+  {
+    "question": "I spent $25 on a voucher but haven't received anything. Could team give me a refund or provide me with the code? <@570638177401045002>  My did : iden3:billions:main:2Vs6tg3FhgbFFwftvp9uxboMMPxp4kiBncZY5CGsb9",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "How do I check the box for the AI agent? I can't find the one for iOS.",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "How to connect my wallet with billion profile?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "Wanna know something how can we check if our power level is 6 or not? Because before the update there is the option which is removed now. Is it accidently removed or it would be hidden ?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "i have question , my acc on billions related with gmail only , and when i login with wallet i see it like new acc , i have to merge ?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "What's wrong? 2 weeks already. And i got 10 USD bonus 2 March",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "I have mistakenly deleted the uniqueness credential instead of the POH. Is there a way I can recover it? I have saved the DID already.",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "I see this, is anything should I have to do?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Where is that channel please?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "I’ve had this issue for a while. What do I do please?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "So is there no solution to this?Should I leave this project?😒",
+    "answer": "Despite repeated questions, no one could provide a solution.This is really very disappointing and annoying.If the team and the mod don't have a solution, they say i won't bother with it anymore.It is rude to remain silent despite everything.😒"
+  },
+  {
+    "question": "Hello, I've been with you since the first app came out for this project and have supported it from the beginning. Can someone explain why, after releasing a second app and requiring people to register from scratch again, I can't register my face because you have an AI that only registers you once in your entire life, and I only have one face? Does this mean I won't be able to get past the basic registration and lose all the time I've invested in this project? This isn't the first time I've complained, and the updates haven't fixed my problem. Thank you",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "For POU just scan your face   And for POH image of your documents are needed  And if you are experiencing some issues while verifying then clear the cache and try again  <@1243307955240308876> what's the issues??",
+    "answer": "I did. That’s when it brought out the notification on the first imager ‘ failed to fetch image. Functionality may be limited’"
+  },
+  {
+    "question": "<@1473473821188030688> And where is that ticket?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "What should I do now please advise?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "How do we connect our wallet holding the NFT'S to billions?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "I’m saying again that I have not created any other account on Billions. I only have one account. I already claimed the PoU from this account before, but now the claim option is showing again. When I try to claim it, it says that the PoU has already been claimed on separate accounts. I have posted several times to support but still haven’t received any solution. What should I do now, sir?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "How to clear error",
+    "answer": "This may be a temporary system issue. Try refreshing the page, clearing cache, or waiting for the next update from the team."
+  },
+  {
+    "question": "After transferring Power from Identity Portal to Identity Wallet, a different number is shown. Is this how it should be?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "Account #1 (screenshot 1) – points, Uniqueness credential, X, Discord, Telegram credentials Account #2 (screenshot 2) – Proof Of Uniqueness (PoU)  According to the guide: - Passport / Aadhaar credential for: complete verification on Account A (this will revoke the same credential from Account B). - Telegram / Discord: remove/unlink from Account B and then claim them on Account A.  I removed the X, Telegram, and Discord credentials to add them to the account that has PoU. But I cannot do this without the Uniqueness credential, which is tied to the account without PoU.  Could you please advise what I can do, and how important this step is before I contact support? <@435658674334203924>",
+    "answer": "To link your Discord account, open the project website or dashboard, go to Settings or Profile, choose 'Connect Discord', authorize the bot, and confirm the connection."
+  },
+  {
+    "question": "Please where are the support team? We need your assistance",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Do you need a new code ?",
+    "answer": "Please this referral code has been stock in my account and i don't know why, i have tried to remove it, but is not working at all,I'm beginning to think my account has been compromised and i don't want to use this code, please help me out here"
+  },
+  {
+    "question": "But have you scan your face before?",
+    "answer": "I only have one account buddy"
+  },
+  {
+    "question": "Have there been any updates to the “Billions” app on Google Play? I reinstalled the app, and now I'm getting a notification that says: \"Time to update. We’ve added some cool new features. Update the app to continue.” It redirects me back to the “Billions” app on Google Play, but it’s already updated and yet I still see this notification (“Time to update”) every time I open the app. <:pepelaugh:1351671663477129298>",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "If I accidentally verified and used NFC on a new account (I didn't notice I logged in from the wrong source), can I cancel verification and do it on my own account?",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "Receiving this error while scanning adhaar qr, any fix?",
+    "answer": "This may be a temporary system issue. Try refreshing the page, clearing cache, or waiting for the next update from the team."
+  },
+  {
+    "question": "Guys, I'm having trouble verifying my agent. Why is this happening?",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "Bro, I am on IOS and just installed app  <@1311378352048705696> <@1015027893820194886> can this be looked into?",
+    "answer": "Clear cache and try again"
+  },
+  {
+    "question": "Yo! Anash  <:Billions:1401900509639479336>   What could be the problem? Maybe you know... 😅   I reinstalled the app, and now I'm getting a notification that says: \"It's time to update. We’ve added some cool new features. Update the app to continue.“ It redirects me back to the ‘Billions’ (Early Access) app on Google Play, but it’s already updated, and yet I still see this notification (”Time to update\") every time I open the app.",
+    "answer": "Hey there, we are waiting for an update from team as already shared and team looking into this. Appriciate your patience!"
+  },
+  {
+    "question": "Could you take a look at my issue? I think there’s some confusion with \"Uniqueness\" and \"Proof of Uniqueness\"",
+    "answer": "Hey there, we are waiting for an update from team as already shared and team looking into this. Appriciate your patience!"
+  },
+  {
+    "question": "My POH has expired. How can I request new one?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "why's no one talking about this error? i have it as well.",
+    "answer": "This may be a temporary system issue. Try refreshing the page, clearing cache, or waiting for the next update from the team."
+  },
+  {
+    "question": "Mistanly Deleted My Expired POH & Liveness. How Can I Re-Verify It? Plz Help",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "How to register power?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "hello Im loging to app by my Gmail account can I link me evm wallet to this acount to loging by the wallet too??",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "How?",
+    "answer": "You can do liveness check again"
+  },
+  {
+    "question": "Migration is not power registrr process right?",
+    "answer": "Not yet live. Pls follow up on <#1351538381577785408>"
+  },
+  {
+    "question": "dear sir besic task completed this is enough ?",
+    "answer": "Migration is automatic and system has done it for most Billions members"
+  },
+  {
+    "question": "All Ok?",
+    "answer": "Liveness check is your facial check. Check the app and do it"
+  },
+  {
+    "question": "how can I re verify PoU, Liveness Credential and uniqueness credential ? I haven't any button for it",
+    "answer": "Yeah"
+  },
+  {
+    "question": "It seems you have claimed this in another account?",
+    "answer": "have solution for this or game is over"
+  },
+  {
+    "question": "Does anyone face a challenge while purchasing the Premium badge? I did mine, unfortunately, I am not able to redeem the voucher. I need help please",
+    "answer": "If you purchased a premium badge but it does not appear, wait a few minutes and refresh your account. If the issue continues, contact support with the transaction proof."
+  },
+  {
+    "question": "Didn't you see where to do PoU on the app?",
+    "answer": "no, i haven't any availaible updates oh, maybe i made mistaker, i have expired PoH, Lieveness Crenedtial and uniqueness credential"
+  },
+  {
+    "question": "Check all my actual credentials . Do I need to do something else ? For example re-verify expired",
+    "answer": "Didn't you see where to do PoU on the app?"
+  },
+  {
+    "question": "How to resolve this issue?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "bro, how? I haven't this option ...",
+    "answer": "Don't delete anything. Just re-verify again"
+  },
+  {
+    "question": "Did you see where to re-verify again on the app?",
+    "answer": "bro, how? I haven't this option ..."
+  },
+  {
+    "question": "Deleted how to add back?",
+    "answer": "Delete and add back."
+  },
+  {
+    "question": "<@1037714669957300275> Regarding the merging of 2 accounts, I once logged in using my wallet and it created a separate did, however I don't have any points or credentials on the wallet account, just my Genesis NFT, do I need to merge it with my main account or is there no need?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "How to check this?",
+    "answer": "Still super og not added!!!!"
+  },
+  {
+    "question": "Do you have same NFT in your other account?",
+    "answer": "<@1037714669957300275> Regarding the merging of 2 accounts, I once logged in using my wallet and it created a separate did, however I don't have any points or credentials on the wallet account, just my Genesis NFT, do I need to merge it with my main account or is there no need?"
+  },
+  {
+    "question": "Did you reconnect?",
+    "answer": "Still super og not added!!!!"
+  },
+  {
+    "question": "Hey bro, I am receiving this error while verifying id, any fix?",
+    "answer": "The merging is only for points."
+  },
+  {
+    "question": "Okay, thank you, what about the NFT inside our wallets, do you feel that they will give us an option to connect our wallet during registration?",
+    "answer": "If there is no points on the secondary account than you don't have to merge"
+  },
+  {
+    "question": "My poh liveness has expired will there be any problem in future?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Oops! The required JWK member \"dp\" was missing (while handling encrypted-issuance-response message) why i cant verify? why i have thiss?",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "what's up bro",
+    "answer": "ban or delete please <@1366389525496205414> <@1203181714424463371> is skem"
+  },
+  {
+    "question": "Have you updated your app?  If yes then clear the data of app and re try",
+    "answer": "I couldn't login with my email   What can I do pls    I tried it over many times upgraded but still same error"
+  },
+  {
+    "question": "Where to send connection request for account merge?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "**gBillions,** <@937702343309418548> <@1331310642854105140> <@1366389525496205414> <@1297796537484578887>   I’m a bit confused right now. I registered for the Billions app using **Account A**, but my **X credential is connected to Account B**. Is that okay?  My X credential uses a different account because **my previous X account (Account A) was suspended before**.  Will this cause any problems?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "How to reactivate it, sir?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "My  liveness has expired will there be any problem in future?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "that's mean no problem with that right? alright thanks Afridii for help <:cutecat:1351671388624388107>",
+    "answer": "All good 👍"
+  },
+  {
+    "question": "<@1037714669957300275>  When will they fix the ability to do face verification?",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "My poh and liveness credential expired. Should I renew it or is it still okay ..?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "is it mandatory to register my profile to billions app?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "How many times should i ask to fix this issue or solve? Why didn't mod response",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "After logging in with Google, the \"Wallet Connect\" button is not showing. Was it missing from the start?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "What is problem ? <@1297796537484578887>",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "What are those?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Hello, I am from Nigeria and finding it challenging to complete my KYC. Could you kindly let me know if an international passport is the only document required?",
+    "answer": "Hy"
+  },
+  {
+    "question": "Guys how to résolve this problème expiration proof of humanity ?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "I've got the basic badge, I'm I good to good , or I have other things to complete??",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Please, can I use another ID card, like my NIN, to do my KYC?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "What is the cause of this?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "What about those without a passport? Won't they be able to complete their KYC? I think the team should provide alternative options for KYC documents.",
+    "answer": "For now only passport"
+  },
+  {
+    "question": "brother it's will more better if you will claim verified badge  <@1158713420250611812> clear cache and try again  <@1169655651358756867> you can use your country citizenship but you have to buy premium badge cost (25$) Otherwise you can wait for more updates in <#1351538381577785408>   <@984407368932675604> seems you already verify and claim your credentials Have you claim your credentials in another account?",
+    "answer": "I've got the basic badge, I'm I good to good , or I have other things to complete??"
+  },
+  {
+    "question": "For me from website only two methode exist i can t renew ?",
+    "answer": "Remember passport verification isn't mandatory"
+  },
+  {
+    "question": "guys my POH- Livenes badge expired do i need to delete and claim again?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Is Pou same as poh",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "how to check my wallet in the billions app?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "There is no such option to reverify POH  I already told you \"If the POH credentials expire, it shouldn't be redone because POH is obsolete. What is being used now is POU. If POH has expired, they should leave it like that and do the face scan for POU.\"  <@977685716911947816> it's seems you already verify your uniqueness  Did you have verifed  uniqueness in another account?  <@783558128318283782> unfortunately there is no option to connect or see wallet address  It's may came in future   <@951415715020279808> clear cache and try again  <@1092379996728860773> there is no any options live yet to connect your wallet",
+    "answer": "then try it on different Browser like brave or something else"
+  },
+  {
+    "question": "I need help with this anyone?",
+    "answer": "I keep getting this pop up whenever I try to scan my passport"
+  },
+  {
+    "question": "My Proof Of Humanity has expired. I deleted the credentials. Now how do I claim it again?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "How do I claim POU? <@1284764415165464578>",
+    "answer": "If the POH credentials expire, it shouldn't be redone because POH is obsolete. What is being used now is POU. If POH has expired, they should leave it like that and do the face scan for POU.   So don't delete your credentials first"
+  },
+  {
+    "question": "Pls I keep getting this error saying I've done proof of uniqueness on another account and I don't think I've done that. Can someone help me?",
+    "answer": "This may be a temporary system issue. Try refreshing the page, clearing cache, or waiting for the next update from the team."
+  },
+  {
+    "question": "I have a face in the uniqueness of billions but I don't have an ID card or passport. What if I use someone else's passport or ID card to do kyc?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "This is expired liveness credential, proof of liveness. Any issue ?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "What is the cause of this ?  I'm trying to merge my accounts that is currently splitt",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Does anyone have answers to my problem pls   Several times I have",
+    "answer": "Have you updated your app?  If yes then clear the data of app and re try"
+  },
+  {
+    "question": "<@1366389525496205414> I have a face in the uniqueness of billions but I don't have an ID card or passport. What if I use someone else's passport or ID card to do kyc?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "<@1284764415165464578>  Hello,  I can log in to my account using my email and I can see my old Power and progress.  However, when I connect my MetaMask wallet, a new DID is created instead of linking to my existing account.  Old DID: did:iden3:billions:main:2Vnsaf8UHRDgj8cTHRxqoS5WqtJir6pPuZE9cFtRBr  Wallet address: 0x49f152359648e4EAaEBCcB3881a83426e46Cb252  Could you please link this wallet to my existing DID?  Thank you.",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "What is the problem?  Please help me",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "How long will a new role that i just acquired on Billions discord appear on the Billions web app",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "So support ?",
+    "answer": "What is the cause of this ?  I'm trying to merge my accounts that is currently splitt"
+  },
+  {
+    "question": "I have the PoU on the account I created with my wallet but have other credentials on the one created with my email.  I tried to do the linking and do my basic uniqueness verification on the account with PoU,but it’s not working.  It keep saying I have account somewhere .  Can I terminate the one with PoU  and proceed with the other account that have my airdrop points?  Will I be able to do the PoU again on my main account?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "Hi sir, is there any problem with my account?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Sir I got the problem..  May be when I tried to complete PHO then I was loged in with my wallet but I sould to log in with my gamil... Sir I have already delete that account..  May I now get PHO or basic badge?",
+    "answer": "Read here fams <#1351538381577785408>"
+  },
+  {
+    "question": "gbillions, when I paste it into the browser it passes the first two checks but gives an error on the last one.  Can you help me with this?",
+    "answer": "This may be a temporary system issue. Try refreshing the page, clearing cache, or waiting for the next update from the team."
+  },
+  {
+    "question": "Hello,these are the mainly two steps to take to merge my accounts together right?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Is the AI agent really necessary for the eligibility requirements sir?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Bug Report — Verified Agent Identity Skill (OpenClaw Agent) I already had a Uniqueness Credential previously verified on both Google and MetaMask accounts. I then tried to link a new OpenClaw agent identity using manualLinkHumanToAgent.js. First attempt: opened the verification link on PC — face scan failed due to poor camera/lighting. Second attempt: re-ran the script (new link), completed face scan successfully from mobile. System rejected it as duplicate: \"Your identity cannot be verified as unique because you claimed your uniqueness credential with a separate account.\" To fix this I deleted the Uniqueness Credential from both my Google account and MetaMask wallet on app.idos.network and retried — same error persists. Now I'm left with NO valid Uniqueness Credential at all and cannot complete the agent verification. Is there a way to manually reset this?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "Is account A and account B using the same email or different emails? Because in the video, the emails are the same.",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "hello fam, pls can somone help me with instructions on how to get my Ai agent?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "<@1311378352048705696> I need help. I need to update my personal information in the app, but my passport has expired. What should I do?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "<@1073531265095061605>  <@1311378352048705696> I need help. I need to update my personal information in the app, but my passport has expired. What should I do?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "you mean your physical passport has expired?",
+    "answer": "<@1073531265095061605>  <@1311378352048705696> I need help. I need to update my personal information in the app, but my passport has expired. What should I do?"
+  },
+  {
+    "question": "Yes, but I am currently in another country and cannot exchange my passport. What should I do?",
+    "answer": "you mean your physical passport has expired?"
+  },
+  {
+    "question": "What should i do ?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "what error are you getting?",
+    "answer": "Am using one so wat could be the error now"
+  },
+  {
+    "question": "when you use expired passport does it show error?",
+    "answer": "Yes, but I am currently in another country and cannot exchange my passport. What should I do?"
+  },
+  {
+    "question": "what error do you get>?",
+    "answer": "please how solutions  why iam cannot claim this"
+  },
+  {
+    "question": "what do you mean?",
+    "answer": "Please has this Campaigns expired"
+  },
+  {
+    "question": "I don’t have any other account. I already claimed it earlier with this same ID, but now the claim option is showing again. However, I’m unable to claim it. Because of this, the other features are not unlocking. What should I do now? <@1073531265095061605>  brother",
+    "answer": "PoU can only be claimed once in your lifetime"
+  },
+  {
+    "question": "I have the card then why not?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "What should I do then?  And if I don't confirm my details, will I not receive the reward?",
+    "answer": "ohh then there is nothing we can do for now"
+  },
+  {
+    "question": "Can I get verified with my wife's passport?",
+    "answer": "i did answer you first question fam"
+  },
+  {
+    "question": "Has anyone else experienced this? I had successfully verified my account previously, but after upgrading the app, I'm having trouble verifying it.",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "What i can do",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "How i can do it for passed?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "I can import image, what's wrong?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "can I change my wallet address sir?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "Any admin here?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "After i click on 'import image' and select my id after it shows up nothing? What's wrong? Can anyone please help?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "So I get this any time I try to claim my verification badge   I have verified with my international passport and other credentials but I can't claim this .  What can I do?  I need a response please",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "Not claiming and points also not showing... What is the solution??",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Anyone tell me the solution.. i did, t use promo code when buy this.... Tell me? 2 months to go... Problem not solved",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "You have to pay in usdt, did you do that?",
+    "answer": "For Premium badge , I paid 25 dollars but not received any vouchers for redeem !! please help  <@1073531265095061605> <@1015027893820194886> <@1351868084331221043> <@1015390680463450112>  I have brought this up but it seems no body i replying. I need help  0x0fec5f6ed7036cb63258cdb31e4f7b1d315a09da3040eae5e71689aaeab08290  This is the transaction hash. Bcos of the 5min delay on here, I cant respond to you swiftly as I want to.   0x8002926e333bB4b75e8275589865b008209a795D (wallet sent from)  Webwalker14@gmail.com (profile email)"
+  },
+  {
+    "question": "Hello, how can i fix it?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "What's",
+    "answer": "Your has no chip"
+  },
+  {
+    "question": "Verification failed it says what should i do most of us faced same issue any support mod?",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "can you show screenshot please",
+    "answer": "Verification failed it says what should i do most of us faced same issue any support mod?"
+  },
+  {
+    "question": "what error are you having?",
+    "answer": "Yes logged in with Google"
+  },
+  {
+    "question": "How to fix",
+    "answer": "Your has no chip"
+  },
+  {
+    "question": "can you try to delete app please and install new one from playstore",
+    "answer": "My issue"
+  },
+  {
+    "question": "can you show screenshot of this please",
+    "answer": "Good day I can't purchase voucher ..like tried it twice and still not working   The app is slow to approve transaction..like it should be checked   I really need improvement in the app"
+  },
+  {
+    "question": "<@1073531265095061605> ?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "No one can help me with my problem ?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Please tell me how I can restore my Proof of Humanity? It's already expired.",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "All my other verifications are done, only the agent verification is left. Is this necessary for airdrop?",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "<@1073531265095061605> <@1124267507709120694> my proof of humanity was expired so I deleted it . Will there be a problem because now there is no option to do that again ?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Guys when is this going to be fixed ?? Now reward has reduced to 800 Bill  Is there anyone also facing this issue or is just wasted my money",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Is there some kind of registration for rewards? I don't want to miss anything.",
+    "answer": "You don't need to this was removed for everyone"
+  },
+  {
+    "question": "Any premium member here just want to ask something  I am thinking of buying premium  Can I do the verification then  With my national id card instead of the NFC enabled passport?  <@1073531265095061605>  <@1124267507709120694>  <@1351868084331221043>   <@1052506851301924864> it will be soon announced not yet",
+    "answer": "Is there some kind of registration for rewards? I don't want to miss anything."
+  },
+  {
+    "question": "can build one for you",
+    "answer": "Please who can help me to do my agent verify identity, because I was take a days but it's not verify"
+  },
+  {
+    "question": "Please is the reward still available? Code isn't working",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Can someone help me? verified agent verification failed",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "Anybody here?",
+    "answer": "I have already completed my uniqueness Verify before 1-2 month ago. Then it showing verified.  But still verified tick gone,and again Uniqueness option open. When i try to complete this problem showing every time. This is my account and My face in uniqueness KYC. What can i do now"
+  },
+  {
+    "question": "<@1015027893820194886> <@1073531265095061605>    My these credentials are expired in billions app, specially my natianal id document( Adhar Card) How i can verify again?  please help me",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "Why does my KYC account keep getting stuck and not completing when I click the claim button after using the facial recognition tool?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "I had logged into Billions app using wallet .. Now it shows zero XP .. when I login to my account using Gmail it shows 12.5k XP but I cant verify selfie and ID on that account .. what cant this useless system sync ??",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "Isn't it the same account whether I log in using a wallet or gmail ? is there anyone to help me ?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "why there is no mod to help ? where i can raise a ticket ?  Arent we important ?  Now i am logging in using Email and when I try to verify credentials it says your credentials have been already  used by another account .. and account shows 12.5k power ...                                                                                                                                                                                                                When I login using Wallet it shows Zero power and shows credentials .. Why these two different login methods created two DID ??                                                                                                                                                                                                                                  Now I did delete all creditiantials from Wallet linked account .. Still its not working",
+    "answer": "I had logged into Billions app using wallet .. Now it shows zero XP .. when I login to my account using Gmail it shows 12.5k XP but I cant verify selfie and ID on that account .. what cant this useless system sync ??"
+  },
+  {
+    "question": "Lmao how many times should we ask and no one response? What should we do or fix your app",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Useless update .. If i have to email to get support why we have discord?? .. Why did u have wallet as an option to login if it was about the login method used to create account ? Your support will ask for $100 as experienced by others. Its better I leave this project all together.  I have deleted my credentials from from wallet logged in account and still when i try to verify credentials using gmail logged in account it shows my credentials have been already used. That means you are saving our personal data on your servers which isnt ethical at all. <@1124267507709120694>  I am not saying I I am expriencing this right now .. that when I have cleared data still It shows that my credintials have been used already",
+    "answer": "https://discord.com/channels/1347581046442688553/1351538382999654433/1469035364877336729  Read here fams"
+  },
+  {
+    "question": "mean friend? who said that to you",
+    "answer": "Useless update .. If i have to email to get support why we have discord?? .. Why did u have wallet as an option to login if it was about the login method used to create account ? Your support will ask for $100 as experienced by others. Its better I leave this project all together.  I have deleted my credentials from from wallet logged in account and still when i try to verify credentials using gmail logged in account it shows my credentials have been already used. That means you are saving our personal data on your servers which isnt ethical at all. <@1124267507709120694>  I am not saying I I am expriencing this right now .. that when I have cleared data still It shows that my credintials have been used already"
+  },
+  {
+    "question": "do not provide false information team billions Never ask for money or even send a dms be careful",
+    "answer": "Bro I had 30k plus points and now all are gone, tried messaging the support team via email, he was helping and suddenly stopped helping because I refused to deposit $100 in my account lmao"
+  },
+  {
+    "question": "Why my data has been saved even after deleting the account ?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Okay so you mean your mail isn’t billions.network@mail.com ???",
+    "answer": "do not provide false information team billions Never ask for money or even send a dms be careful"
+  },
+  {
+    "question": "hoew verify without nfc?",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "Is necessary to create agent for eligibility?",
+    "answer": "don't spread fake news"
+  },
+  {
+    "question": "Did idOs verification here now?",
+    "answer": "Still 😭"
+  },
+  {
+    "question": "Where did you got it? There are more scammers around beware of it",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Why i can't login sir??",
+    "answer": "Try logging out and logging in again. If the problem continues, clear your browser/app cache or try another device."
+  },
+  {
+    "question": "my face verification seems to be detected as already completed. I believe I verified my face a long time ago  using my wallet. Now I created my Billions account using Gmail and want to verify here.  the same wallet is already connected to my Billions account.It is the wallet I used a long time ago for face verification.  But When I log in with my wallet, it shows that I am verified, but there are no Power Points there. When I log in with my Gmail account, I have 34,600 Power Points and referrals, but I cannot complete face verification. Both accounts are mine and the same wallet is connected. Could you please help merge the verification from my wallet account with my Gmail account?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "Agent tab? In the app? If you're trying to connect your agent, follow Sam's guide on twitter.",
+    "answer": "Pls, I can't find the AI agent tab. Its not visible. Any idea"
+  },
+  {
+    "question": "Agent not being verify , always showing error ,I've also cleared catches of app ? Any solution? <@1094178642562662470>",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "hey billions team,  i just checked and noticed that some creators i nominated earlier have now received super og, but i still haven’t received the scouter role.  is there any specific reason for this, or anything else i need to do from my side?  thanks.",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Do you have two accounts, one with email and the other one with wallet?",
+    "answer": "The verification was completed 1-2 months ago, but it's like this ahead of TGE  🫩"
+  },
+  {
+    "question": "mine shows:  \"Rejected: Your identity cannot be verified as unique because you claimed your uniqueness credential with a separate account. You can only claim it once. Login in with your account with which you claimed the uniqueness credential before.\"  i did this before and success. any clue, mod?",
+    "answer": "Try logging out and logging in again. If the problem continues, clear your browser/app cache or try another device."
+  },
+  {
+    "question": "So there is no solution now ?",
+    "answer": "There's a simple guide using termux on agent related issues <#1479094084290216026>   Sometimes it's hard when you're using github and trying to pair it on the app Recommend to pair it on web version using termux"
+  },
+  {
+    "question": "Did you follow the essential steps in verification? Please follow Sam's guide on x to ensure a smooth agent verification. You can also go to <#1479094084290216026> for agent related issues",
+    "answer": "Agent not being verify , always showing error ,I've also cleared catches of app ? Any solution? <@1094178642562662470>"
+  },
+  {
+    "question": "where?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Is anyone else in the same boat? This was the second check mark. Now, after checking again, it's gone, even though the account is still the same. why ? <@1094178642562662470>",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Hello Support Team,  While running the migration, I received a message saying that my email had already been used to import prereg Power into another Billions App account. However, I have never logged into or imported my prereg Power to any other account. After the migration, all of my points disappeared. Could you please check this issue and help restore my prereg Power?  Thank you.",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "I bought a Visa Trai but my country isn’t supported for KYC. Any workaround?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "What happened here? Ive tried everything clear cache,uninstall,update,update all,force stop,clear data everything i did but everytime i log in my pc it shows another account  I used same email in both desktop and mobile phone while im logging in i lost all my power and credentials like its another account but im using this same email horizonblue012@gmail.com that i used way back may 2025 help me with this issue",
+    "answer": "Try logging out and logging in again. If the problem continues, clear your browser/app cache or try another device."
+  },
+  {
+    "question": "How to fix this sir?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "What do you wanna do?",
+    "answer": "What happened here? Ive tried everything clear cache,uninstall,update,update all,force stop,clear data everything i did but everytime i log in my pc it shows another account  I used same email in both desktop and mobile phone while im logging in i lost all my power and credentials like its another account but im using this same email horizonblue012@gmail.com that i used way back may 2025 help me with this issue"
+  },
+  {
+    "question": "can anyone help me?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "many people have the same problem as me?",
+    "answer": "It's being looked at."
+  },
+  {
+    "question": "Any solution any expert here ?",
+    "answer": "Agent not being verify , always showing error ,I've also cleared catches of app ? Any solution? <@1094178642562662470>"
+  },
+  {
+    "question": "<@1094178642562662470> sir, just have an issue, I have the billions supermask role but I claimed it using other wallet other than the main one connected to to the website, will this be an issue for upcoming rewards, or I should send the nft to the main wallet and reclaim the role ?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "Do you have proof of other roles except early adopter role? Because I don't think we can get that one back",
+    "answer": "Bro please help me <@1094178642562662470>"
+  },
+  {
+    "question": "Help solutions ? Bro",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Why my main account registered as a new bill account as i used it before migrating wth is this?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Hi, sir ask question my human verification always fails. I already reach the final step Link Human to Agent, but it still shows “Verification failed – Error downloading circuits.” Could someone help check this?",
+    "answer": "One of the accounts must have a credential and you should be aware about it since it involves your activity, your face scan."
+  },
+  {
+    "question": "I have deleted POHs but Still can't, what should I do?",
+    "answer": "Delete the POHs because they are now obsolete. After deleting them, try again."
+  },
+  {
+    "question": "Anyone help ? Any expert  Can't verify agent",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "The POH was obselete so deleting the credentials did not do anything. Have you done the face scan with any other account before?",
+    "answer": "I have deleted all POHs, as per your instructions but it always fails sir"
+  },
+  {
+    "question": "This means you already claimed your uniqueness with another account. Did you log in through another way?",
+    "answer": "<@1124267507709120694> I always fail to verify proof of uniquees, while other people get it automatically from idos, speaking of idos I also participated in the event. I have tried to verify it several times Proof uniqenees manually repeatedly system rejects"
+  },
+  {
+    "question": "??",
+    "answer": "hey billions team,  i just checked and noticed that some creators i nominated earlier have now received super og, but i still haven’t received the scouter role.  is there any specific reason for this, or anything else i need to do from my side?  thanks."
+  },
+  {
+    "question": "What are you trying to do?",
+    "answer": "Help me please"
+  },
+  {
+    "question": "<@1094178642562662470> I have been trying to claim the uniqueness for almost an hour, but it is still stuck loading and not working. Could you please help me resolve this issue?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "How to resolve this issue?  Over 3 days now",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "but its an old nomination right?",
+    "answer": "It's been said countless times that the scouter role is NOT available anymore."
+  },
+  {
+    "question": "How is this sir?",
+    "answer": "We are working on a fix for this, Napes"
+  },
+  {
+    "question": "What is this what happened to my account verified with tria rewards and verified all credentials i just switched to a new phone and then this happened i cant log in with only account same email im logging in its not working already done migrating way back lol what is this im stressed rn i wanna recover this pls any admin or mod who can answer to this",
+    "answer": "Try logging out and logging in again. If the problem continues, clear your browser/app cache or try another device."
+  },
+  {
+    "question": "Why can't I verify my Tria username?",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "Did you use the Billions code?",
+    "answer": "Why can't I verify my Tria username?"
+  },
+  {
+    "question": "I already said I don't use another account, my account is also linked to idos, if other people get automatic verification from idos why can't I?",
+    "answer": "Already told you to use the account which you claimed your uniqueness, you probably log in with wallet and email"
+  },
+  {
+    "question": "You claimed it before? That's what you meant?",
+    "answer": "I had previously entered the confirmation, but when I logged out and logged back in, it disappeared."
+  },
+  {
+    "question": "What I mean is, I previously entered my Tria username and the Billions app confirmed I was eligible for the reward, but when I logged out and logged back in, the previous confirmation was gone. Instead, it showed the original status as if I hadn't entered my Tria username and confirmed it. When I tried to enter it again and confirm, the Billions app showed an error as in the image I sent.",
+    "answer": "You claimed it before? That's what you meant?"
+  },
+  {
+    "question": "How did you plan to make that transfer?",
+    "answer": "Transferring of eligible points from account A to account B but unfortunately can’t log into account B to approve transfer of account A"
+  },
+  {
+    "question": "If I log in with my Google account and link it to my EVM wallet, will it sync to one account since I'm already logged in with my EVM wallet?",
+    "answer": "Make sure you have logged in correctly, in the same way you did before"
+  },
+  {
+    "question": "So if we use the account where we claimed the uniqueness, what will happen to our powers on the email login? my powers are on my email account, while the uniqueness is on my wallet.",
+    "answer": "Already told you to use the account which you claimed your uniqueness, you probably log in with wallet and email"
+  },
+  {
+    "question": "I can't verify on billions application, what should I do?",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "Can I get back my powers on email login to wallet?",
+    "answer": "So if we use the account where we claimed the uniqueness, what will happen to our powers on the email login? my powers are on my email account, while the uniqueness is on my wallet."
+  },
+  {
+    "question": "Thank you so much so it’s not advisable to go  ahead and post it on X?",
+    "answer": "Sorry about that, we need to wait for the update to be officially announced 🙏"
+  },
+  {
+    "question": "Gm any assistant?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "I bought a Visa Trai but my country isn’t supported for KYC. Any workaround? <@1094178642562662470>",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "The account I logged into using my EVM wallet is the one I verified and linked to the Gmail account I previously logged into. So, it's not syncing?",
+    "answer": "No, that's not how it works, you need to keep log in the same way you did before"
+  },
+  {
+    "question": "Haha, now I failed both of my logins on the Billions app. I already deleted the uniqueness from my wallet because I wanted to use it on my email login. But when I tried to claim it again on my wallet, it failed too. 😂  Why this so complicated? I am human 😭",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "hey guys Will I still receive the reward after TGE if my passport is not verified?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "What question do you want to ask?",
+    "answer": "<@891744236934922300> <@969228931687411752> <@1397542562041954318>  No one here addresses our problems"
+  },
+  {
+    "question": "sir  Will I still receive the reward after TGE if my passport is not verified?",
+    "answer": "What question do you want to ask?"
+  },
+  {
+    "question": "Finally, after a long struggle, you asked now, \"What is my problem?\"  The app isn't working, the website isn't working, and I can't complete tasks, I've updated it, deleted it, and tried everything, but the problem persists.",
+    "answer": "I asked you what kind of help you needed."
+  },
+  {
+    "question": "Have you tried other browsers?  or do you log in with two accounts on one phone?",
+    "answer": "I mentioned the website isn't working for me. <:eww:1351671476708708445>   <@1256852011463344128> No one here can help you"
+  },
+  {
+    "question": "Yes , It doesn't work. Is it necessary?",
+    "answer": "Have you tried other browsers?  or do you log in with two accounts on one phone?"
+  },
+  {
+    "question": "Any solution for this ?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "What do you mean 2 account  2 Google account?",
+    "answer": "billions 1 person 1 identity  If you have two accounts on your phone this will not work"
+  },
+  {
+    "question": "can i get some help",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "indonesia gbs verif passport kak? <@1124267507709120694>",
+    "answer": "can i get some help"
+  },
+  {
+    "question": "From the app directly doesn't work?",
+    "answer": "using browser i cant verify. its loading"
+  },
+  {
+    "question": "Same here , how to fix this issue ?? <@1259739945753641093> <@1149511323068141619> please help",
+    "answer": "I haven't been able to verify this yet .. any solution to this"
+  },
+  {
+    "question": "If you don't have why the reply bro? You have to check carefully again.",
+    "answer": "I don’t have any other accounts bro"
+  },
+  {
+    "question": "I have an error that i already claimed my credential with another account. What does it mean ?",
+    "answer": "Let me see"
+  },
+  {
+    "question": "Why is this happening to me? I only use one account and one email address.",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Hi all . I have purchased 2 premium badges . I only need one . Can I get my money back?",
+    "answer": "If you purchased a premium badge but it does not appear, wait a few minutes and refresh your account. If the issue continues, contact support with the transaction proof."
+  },
+  {
+    "question": "Gm here. Can’t seem to login my billions app. Anyone who can help out here? Mod maybe",
+    "answer": "Try logging out and logging in again. If the problem continues, clear your browser/app cache or try another device."
+  },
+  {
+    "question": "I have everything in my Email  But created a account using wallet which have no points or credentials  I don't need to do anything right?",
+    "answer": "still try another device tho"
+  },
+  {
+    "question": "yeah, no need to do anything. why create an account with a wallet in the first place?",
+    "answer": "I have everything in my Email  But created a account using wallet which have no points or credentials  I don't need to do anything right?"
+  },
+  {
+    "question": "How do I contact support?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Hello.  I've been trying to do passport verification for the past few weeks. It's been unsuccessful.    Does this affects my eligibility?",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "Hello can you help me?",
+    "answer": "oh okay."
+  },
+  {
+    "question": "How do I resolve this   App updated, cache cleared, uninstalled, I have done everything",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "What do you need?",
+    "answer": "Hello can you help me?"
+  },
+  {
+    "question": "Hi sir, I am from Bangladesh,  When i submit my kyc with NID card  then showing that please upload a clear nid card.  How i complete this??   After, when i trying to solve the uniqueness process then also show that i allready submitted my face in another account but i Didn’t submitted my face any other account. Sir,  Please help me",
+    "answer": "What do you need?"
+  },
+  {
+    "question": "How login with Google account now how to i connect wallet???",
+    "answer": "Previously I did the same, what you can do is reconnect your Discord credentials in billions app, after that the role will automatically be visible"
+  },
+  {
+    "question": "I successfully completed face verification then its  show like this ???",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "Really? 0 power?",
+    "answer": "Am i eligible"
+  },
+  {
+    "question": "How do you have 0 power on your account",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "If I delete an account that is linked to a wallet and linked to a credential, can I use that credential on my other account? And how long after I delete the credential can it be reused?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "How can I make sure I've correctly linked my wallet to the app?🤔",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "https://discord.com/channels/1347581046442688553/1351538381577785408/1482083707132317746  A few days ago when the agent verification came, I tried to login with my Gmail, then it showed me an invalid link.  Then I will login with my wallet, which one I used before. Then I am trying to verify, then I saw that when I logged in with my Gmail and logged in with the wallet, I saw two different accounts.   I used the same wallet on my same account before.. There was a task for wallet verification and the reward was 50 power.  But when I login with my wallet I see the difference between the two accounts..  When I login with Gmail I see that all my information is correct, I saw my power points..  But when I login with my same wallet I saw that there was no information about me (about Discord, Twitter, Gmail, face verification). Like a new account.  Now I have to do this?  <@435658674334203924> <@1015027893820194886> <@1311378352048705696> <@1094178642562662470> <@1124267507709120694>",
+    "answer": "To link your Discord account, open the project website or dashboard, go to Settings or Profile, choose 'Connect Discord', authorize the bot, and confirm the connection."
+  },
+  {
+    "question": "What am i gonna do now since i deleted my expired uniqueness i have not been able to do it again.  Does this mean i won't get the chance to complete the uniqueness verification.",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "<@1331310642854105140> <@1311378352048705696> bro my Uniqueness verify is revoked!  What can i do now   Anyone know?  How to solve this prblm",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "What connect wallet?",
+    "answer": "<@435658674334203924> <@1331310642854105140>  This is what pop up when I tried to connect my wallet"
+  },
+  {
+    "question": "What should i do i need help?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "bro my Uniqueness verify is revoked!  What can i do now   Anyone know?  How to solve this prblm  <@1331310642854105140> <@1015027893820194886> <@1124267507709120694>",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "Hi Team BillionsNetwork / Devs, I'm currently trying to link a verified AI agent identity using the official script from GitHub, but I'm stuck with a persistent \"Verification failed: unknown circuit\" error on the mobile app. Here is what I've done to troubleshoot (on Termux): Clean Setup: Performed a fresh clone and npm install of the verified-agent-identity repo. Circuit Downgrade: I manually edited constants.js to change the circuitId from authV3 to authV2, but the app still doesn't recognize it. Network Sync: I’ve ensured the Agent identity is on the same environment as the app (Mainnet). Link Generation: The script successfully generates the request_uri, but the app fails during the scanning/pasting process. My Details: App Environment: Mainnet Agent DID Prefix: did:iden3:billions:main:... Device: Android (Termux) Is there a specific circuit version or a hidden setting in the app that I need to update to make this work? Any guidance would be much appreciated! Username: AliVyrich",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "Why did it fail?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Is it compulsory to  connect the wallet we hold our nft to billion profile?  Someone help",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "I want to ask, I am one of the first people to buy premium, and until now I can't verify humans, it always fails. Is there a way or suggestion from the team? I bought premium on December 25th, the first billions of anoucement. , help me",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "What does this mean? I haven’t been able to pass verification for two months. Everything was fine with KYC before the app update. What should I do?",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "expired, how to update this?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "I log in using my correct email address and my points is zero. First picture from mises browser the second picture billions app. I also log in using the wallet also zero. Do any of you have the same problem as me?  Thanks for the help ☺",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "hi, for connect two account, who should I send  to the profiles link ?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "How are you doing",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "This still hasnt fix yet?😭",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "why ?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Check if you have 1 or 2 Billions Accounts  Following the recent update from Billions Network about Account Consolidation, some users may have two accounts without realizing it.  Here is a quick way to check:  Ask yourself these questions  1. Did you ever login using Wallet? 2. Did you also login using Google / Email / Discord at another time?  If the answer is yes, there is a chance the system created two separate accounts.  Example: • Wallet login → Account A • Google or Email login → Account B  This can cause your points and activity to be split between accounts.  How to confirm  Go to: Profile → Credentials  Check the following: • Email • Discord • Telegram • PoU (Proof of Uniqueness)  If you notice: • PoU on one account • Points or activity on another account  That likely means you have duplicate accounts.  In that case, you may need to follow the Account Consolidation guide to move eligible points from your secondary account (Account B) to your main account (Account A).  Reminder: One identity can only have one PoU credential.",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "any solution ?",
+    "answer": "why ?"
+  },
+  {
+    "question": "I noticed there are warning icons on two wallet credentials in my Linked Applications (⚠️). Could you please explain what they mean?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "I have completed the basic badge, verified and could not get the premium badge. Will this affect my points or eligibility criteria?",
+    "answer": "If you purchased a premium badge but it does not appear, wait a few minutes and refresh your account. If the issue continues, contact support with the transaction proof."
+  },
+  {
+    "question": "What??",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "I have a question on announcement, what if your PoU credential specifically face verification is on account B (which is accidentially/mistakenly wrong email use for face verfication)  my main account can't do face verfication to have PoU credential because of account B?",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "🙄  so what can we do now ?",
+    "answer": "that so much people with same problem no solution at all  bro"
+  },
+  {
+    "question": "Always loading 🥴 just fed up with this!!,  please solve this issue...  And also deleted my expire credential for this but still not working  what should i do??  Tell me",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "<@1203181714424463371>  are you there ?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Hello <@1073531265095061605> , <@1065781760715145226> , <@1298115422805295175> , <@464130428757082113>  sorry to tag you all, I have a few questions:  1. What are the benefits of getting the premium badge if already I've verified with my passport or is there anything else?  2. Why haven't there been any engagement tweets in a long while now?  3. How does the amplifier role work, and is part of the reward criteria also?",
+    "answer": "If you purchased a premium badge but it does not appear, wait a few minutes and refresh your account. If the issue continues, contact support with the transaction proof."
+  },
+  {
+    "question": "Why name verification is failed??",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "I don't see any agents in my profile. Can you help me? What exactly do I need to do? Please reply. It's been a month. I'm asking.",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "<@1073531265095061605> I had submitted my CV 15 days ago.... Now I have re-submitted my CV once again newly.... Now should I delete my 15 days ago old CV link from the <#1474055251223904347> ???",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Thanks for the clarification.  In that case, which account should I continue using for future missions and activities?  My wallet login account currently has my verified credentials, while my Google login account holds the Power Points. I want to make sure I’m using the correct account going forward.  Also, will this separation affect mission rewards, eligibility, or any future distributions?  And are there any plans to support merging these accounts in a future update?",
+    "answer": "two log in methods means two different accounts, atm there is no way to merge. For now you can wait for future updates"
+  },
+  {
+    "question": "Still no agent option for me ???",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "whats the issue?",
+    "answer": "<@1073531265095061605> i  reinstall the app now it showing like this ..."
+  },
+  {
+    "question": "????",
+    "answer": "I don't see any agents in my profile. Can you help me? What exactly do I need to do? Please reply. It's been a month. I'm asking."
+  },
+  {
+    "question": "As I talk for now can’t access my account completely is there anyway you could help me?  I suggest team should look into the issue related with billions app it’s so frustrating",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "<@1323982554444992552> How can I add the agent?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "whats the question fam?",
+    "answer": "@kai bro have dev related questions where should i ask  <@1397542562041954318> <@891744236934922300>"
+  },
+  {
+    "question": "what action are you doing here?",
+    "answer": "As I talk for now can’t access my account completely is there anyway you could help me?  I suggest team should look into the issue related with billions app it’s so frustrating"
+  },
+  {
+    "question": "How to fixed",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "already verified once still asking for verification what's the problem???",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "can you send your issue here please https://discord.com/channels/1347581046442688553/1481195908921294858",
+    "answer": "“I deleted it and installed it again, but it is still showing like this.”"
+  },
+  {
+    "question": "Thank you when can i expect response ?",
+    "answer": "let me forward this"
+  },
+  {
+    "question": "Do it on your phone...it's easy... I have mentioned you the way and codes in <#1479094084290216026> . Go and check...  <@1261747665327099959> your welcome mate... It's very good to see you become successful",
+    "answer": "<@1323982554444992552> How can I add the agent?"
+  },
+  {
+    "question": "Claim agein??",
+    "answer": "you closed it mate"
+  },
+  {
+    "question": "<@1073531265095061605> I had submitted my og role CV 15 days ago... I newly re-submitted my og role CV again today.... I also have deleted my previous og role CV already .... Will the team check my new og role CV ???",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "I just submitted the OG role CV today after deleting my previous CV..... Is it too late?? Has the team checked OG role desired CVs already.... I am so afraid... Please answer <@1073531265095061605>",
+    "answer": "Team will check all submissions"
+  },
+  {
+    "question": "there is no agent showing? already created",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "what do you mean via website? please kindly use the app",
+    "answer": "Trying to log in to my account via website for app this is the error I get even after updating my app. Besides even being a premium user"
+  },
+  {
+    "question": "whats the issue mate?",
+    "answer": "Dear Billions Network Support Team <@1073531265095061605> <@435658674334203924> <@1331310642854105140> <@1351868084331221043> <@1124267507709120694>   Am  writing to express concerns about several issues affecting our experience on the app. Many members, including ambassadors and agents, are facing challenges with missing opportunities, premium purchase verification issues, and ambassadorship and agent verification problems. These bugs are impacting our ability to fully utilize the platform and potentially causing financial losses.  We understand that technical issues can arise, but timely resolution is key. I kindly request that you prioritize fixes for these issues and provide a clear timeline for resolution. Transparency on the progress would be greatly appreciated, as it would help manage expectations and allow us to plan accordingly.  Am confident in the potential of the Billions Network and appreciate the efforts you've put into building the network. I look forward to seeing improvements and continued growth.   Thank you for your attention to this matter and for continuously improving the platform.  Best regards, Concerned Billions Network."
+  },
+  {
+    "question": "I haven't verified my passport identity (KYC), can I still receive the Airdrop?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "<@1073531265095061605> is this complete or not ? <@1315223333557501953>",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Am i good with it ?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "What are you trying to do to get that error?",
+    "answer": "Help me pls guys"
+  },
+  {
+    "question": "i mean x is suspended, what should i do, create new, will it effect my eligibilty for BILL?",
+    "answer": "wdym by \"my x is sus\"?"
+  },
+  {
+    "question": "What is it about?",
+    "answer": "I've received some unknown emails, please tell me what to do.  <@1015027893820194886>"
+  },
+  {
+    "question": "Can you help me sir",
+    "answer": "What is it about?"
+  },
+  {
+    "question": "Why can’t I claim the **Uniqueness Credential**? It always gets stuck on loading and never finishes. Can someone explain what might be causing this?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Sure, what's the issue you're facing?",
+    "answer": "Can you help me sir"
+  },
+  {
+    "question": "Can you share a screenshot of the issue you're facing?",
+    "answer": "Why can’t I claim the **Uniqueness Credential**? It always gets stuck on loading and never finishes. Can someone explain what might be causing this?"
+  },
+  {
+    "question": "Can you check this guide please https://docs.google.com/document/d/1HQ8CF_q24FoEbarrCFWJkE1VZLHbPYQ20YuMR7zKRpk/edit?usp=sharing",
+    "answer": "I just having this issue when try to verfy my agent"
+  },
+  {
+    "question": "How do i get openclaw bot sir",
+    "answer": "Can you check this guide please https://docs.google.com/document/d/1HQ8CF_q24FoEbarrCFWJkE1VZLHbPYQ20YuMR7zKRpk/edit?usp=sharing"
+  },
+  {
+    "question": "Have you checked yet? Will I be able to qualify for a drop without a verification badge but with a premium badge?",
+    "answer": "Need to check this Uniq"
+  },
+  {
+    "question": "Is it okay for ai agent verification",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "About billions cv Can I share my screen recording?",
+    "answer": "What is it about?"
+  },
+  {
+    "question": "Hello, just got an update, can you generate a new QR to scan? New one can be generated from UIDAI website",
+    "answer": "I have already deleted my expired credentials and try to scan goverment issued adhar digital QR code but it says  error  failed to process proof in trusted execution environment"
+  },
+  {
+    "question": "Will I be able to qualify for a drop without a verification badge but with a premium badge?",
+    "answer": "Need to check this Uniq"
+  },
+  {
+    "question": "Nothing happens when you click on claim?",
+    "answer": "Uniqueness selfie check cannot complete <@1351868084331221043> <@435658674334203924> <@1296522258835181722>"
+  },
+  {
+    "question": "Any responce ?",
+    "answer": "Ill keep you posted mate"
+  },
+  {
+    "question": "Does anyone know how to solve this problem?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Is there any option to bind wallet to billions app ?I have signed up with Gmail account only",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "My points were stolen. Where can I get a receipt?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "It's compulsory to have the app for power point to get eligible for rewards ?",
+    "answer": "Nothing happens when you click on claim?"
+  },
+  {
+    "question": "Do you have your app updated?",
+    "answer": "I have been complaining about this issue for over a week now but no one is responding to me"
+  },
+  {
+    "question": "Can you delete and redownload?",
+    "answer": "I updated my app and now I can't login again...."
+  },
+  {
+    "question": "can you try again after clearing the app data from settings",
+    "answer": "Yes it is updated  i even deleted it and downloaded it before"
+  },
+  {
+    "question": "Did anyone install billions agent? I have such warning, and I don't like it",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "How to resolve this problem?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Is the agent verification mandatory??",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "<@1073531265095061605> why this warning for.... Is the agent harmful for my very personal secured datas?? What's about device API security??",
+    "answer": "Did anyone install billions agent? I have such warning, and I don't like it"
+  },
+  {
+    "question": "Not sure but it’s quite easy to do so why not go for it?",
+    "answer": "Is the agent verification mandatory??"
+  },
+  {
+    "question": "Hello, am I verified correctly?🤔",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "I am experiencing the same,i linked it with the previous gmail, what can i do? I cleared up catche and everything, but it is not working",
+    "answer": "Does anyone know how to solve this problem?"
+  },
+  {
+    "question": "So ur problem is can clicks claim ID Document or nah?",
+    "answer": "i am not able to claim verify credential 😭 someone please tell me how i claim and if not so why"
+  },
+  {
+    "question": "I have a problem. The problem is that when I log in to billions with the Gmail I used to log in, the ones I verified with my passport are not showing. The ones I added the wallet address to, which I gave to Gmail, are showing. What should I do now?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "why server booster role is not showing in app ?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "How to verified agent ser?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Have you tried to update your app?",
+    "answer": "Its realy frustration now!  Solve it kindly."
+  },
+  {
+    "question": "Can you try on desktop please",
+    "answer": "Its realy frustration now!  Solve it kindly."
+  },
+  {
+    "question": "Why does my app show the wrong number of points when I log in through my wallet, even though I entered the email and all the details as I did through Google? My X: @alex1974ap   Email: alex543210alex@gmail.com (used for sign up    wallet   0x0227f882c6a82E93B1320F5c0f691a47FE6c1DEC",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "My problem is still not solved. Who can help? <@1015027893820194886> <@1351868084331221043> <@570638177401045002> <@435658674334203924> <@1311378352048705696> <@1331310642854105140> <@937702343309418548>",
+    "answer": "I paid $25 but didn't receive the premium badge. Can you help? You can see the transaction on EtherScan: 0xf36cbb2497f8fadf245fd1182e0c68d672b5ba760309a566bc62dc05871b323c <@1015027893820194886>"
+  },
+  {
+    "question": "Why, after I completed the task with the Tria card, is it not being counted after I enter my nickname in Tria?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Hello team!  I have a verified human account with full credentials (Uniqueness, socials: Telegram/X/Discord, country UKR), 2+ verified agents, and completed Human-Agent pairing (proof generated).  But when I log in via Google/email, there is NO \"Connect Wallet\" / \"EVM Wallet\" button in Credentials or during agent link. When I try sign in with crypto wallet, the profile is empty (no credentials/agents).  How can I link my EVM wallet to my main account for full rewards eligibility (FAIAR/POWER points)?  My X: @DinisB123 Email: dinis.bizko@gmail.com (used for sign up)  Thanks!",
+    "answer": "To link your Discord account, open the project website or dashboard, go to Settings or Profile, choose 'Connect Discord', authorize the bot, and confirm the connection."
+  },
+  {
+    "question": "did you try doing it on the app?",
+    "answer": "Hello team!  I have a verified human account with full credentials (Uniqueness, socials: Telegram/X/Discord, country UKR), 2+ verified agents, and completed Human-Agent pairing (proof generated).  But when I log in via Google/email, there is NO \"Connect Wallet\" / \"EVM Wallet\" button in Credentials or during agent link. When I try sign in with crypto wallet, the profile is empty (no credentials/agents).  How can I link my EVM wallet to my main account for full rewards eligibility (FAIAR/POWER points)?  My X: @DinisB123 Email: dinis.bizko@gmail.com (used for sign up)  Thanks!"
+  },
+  {
+    "question": "Why this happens?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "I already did it before, but after updating the app, I had to verify it again and it failed. Can anyone help me?",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "How does one that registered with email connect wallet to billions app?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "Why this happens sir again try Kyc getting error fix please",
+    "answer": "This may be a temporary system issue. Try refreshing the page, clearing cache, or waiting for the next update from the team."
+  },
+  {
+    "question": "<@1073531265095061605> <@1015390680463450112>  I have found that a new time limited register option is opened in billions app through a Twitter channel. But there's no register option in my app. Why???",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "So we are not eligible for the TGE soon? 😫",
+    "answer": "Me too.. And not yet getting fixed for months"
+  },
+  {
+    "question": "Moderator shared a link with me, in which it's asking me to add seed phrase. Can I do it or not? Is there anyone who can tell me?\"[1]",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Can you help me with this problem please,  https://discord.com/channels/1347581046442688553/1351538396878868482/1481440271039201340",
+    "answer": "That's a scammer refrain yourself from doing that."
+  },
+  {
+    "question": "Till now??",
+    "answer": "Sir, I had a KYC error before too. Today again, after app update, KYC error came while doing it. I am an old user, please fix it."
+  },
+  {
+    "question": "Gotten guide?? <@1323982554444992552>",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "How to connect Wallet in billions app",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "Hi support team ,  Plz help the fams facing these issues, I saw many same issues in all different channels.   Kindly explain/resolve about this issue so that we can also help/guide others .   And how can one abstain from the issue like this?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Dear  Kai, users are claiming that they have only 1 account and didn't make another one except it.  Then why it happened with them sir?",
+    "answer": "PoU can only be claimed once"
+  },
+  {
+    "question": "How can I update discord roles",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "I verified the wrong account. I accidentally verified my photo on an account that was logged in with my wallet and has no points. My actual account is logged in with my Gmail. Can someone help me fix this?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "what do you mean by that fam",
+    "answer": "How can I update discord roles"
+  },
+  {
+    "question": "Is there a way to link my wallet account to the same email so I can pass this step?  At first you allowed accounts to be created with email, and the wallet came later. I think many people here now end up with two accounts like this. I’m willing to remove the wallet verification and keep everything under one email.  Hope the team can look into this soon for everyone.",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "What should I do about this matter?",
+    "answer": "I should have completed the Tria reward verification before the app update, but it has reverted back."
+  },
+  {
+    "question": "whats happening when you claim?",
+    "answer": "Uniqueness human selfie verify cannot  complete please help🙏 solution my problem <@1073531265095061605> please sir🙏"
+  },
+  {
+    "question": "Sad my face still rejected I don't know why?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "can you send your issue here please https://discord.com/channels/1347581046442688553/1481533705762635878",
+    "answer": "Just loading"
+  },
+  {
+    "question": "Airdrop Registration had just started still many user experiencing this kind of problem when to fix this issue ? After TGE ? Also sad to those uniqueness men just got failed because of not merging the email and wallet address its the team fault though 😵‍💫",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "How do i verify please  <@1073531265095061605>",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "Then how I supposed to log in though and I just wanna do PoU using my gf face and can you explain this ?  Am I not eligible for the airdrop now ? <@1073531265095061605>",
+    "answer": "PoU can only be done once if you did it with the other account you cant do it with the other one"
+  },
+  {
+    "question": "Please i have a question regarding the nft i bought    I bought each of the billions NFT right after the first snapshot    Will the second snapshot include me?  Thanks for your time",
+    "answer": "we havent given any details about airdrop eligibility"
+  },
+  {
+    "question": "im facing issue in verfication  ?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "are you fam? what is it?",
+    "answer": "im facing issue in verfication  ?"
+  },
+  {
+    "question": "Is it a problem  creating billions account without wallet? I have 11k point on this account Does this affect eligibility? Like when claiming bill token where do I claim?  Without wallet 😭",
+    "answer": "you cant change log in method"
+  },
+  {
+    "question": "Is it because of idOS uniqueness, my billions uniqueness expired",
+    "answer": "no issue with that fam"
+  },
+  {
+    "question": "It didn't help, the error still remained<:sadcat:1351671570073911386>    If I delete the account where I already did the face verification, and then verify my face again on another account, the issue should disappear, correct? <@1073531265095061605> <@1311378352048705696>",
+    "answer": "I deleted the account that was created when I logged in using the wallet. Now I'll try to verify my face on my main account"
+  },
+  {
+    "question": "But they told me you guys would fix this problem? Why couldn’t you just make it work properly from the very beginning, so that when logging in with a wallet it wouldn’t create a new account? Now I have to rack my brain and figure out what the hell to do!!!!🤦🏻‍♂️",
+    "answer": "PoU can only be done once fam, once you done it you cant do it again even if you delete your account"
+  },
+  {
+    "question": "So does it means without the poh it wont affect our eligibility? Cos I tried tor this.",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "If you're saying there's no database keeping all the user info, then how come even after I deleted the account I still can't do face verification on a different one?! Tell me",
+    "answer": "🤝"
+  },
+  {
+    "question": "Why is this problem happening? 🤔",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Why was it initially possible to register with Gmail and then link it to a wallet, so that the wallet would sync with that Gmail account? After several app updates, now those who registered with Gmail cannot sync with their wallets again (including myself). Will this affect their ability to receive future rewards? Please clarify this issue. Thank you.",
+    "answer": "PoU can only be done once fam, once you done it you cant do it again even if you delete your account"
+  },
+  {
+    "question": "How to resolve this issue",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Have you updated the app?",
+    "answer": "How to resolve this issue"
+  },
+  {
+    "question": "Dear development team, can you transfer me from one account to my main evidence that I'm human, because I can't get verified and it says that this verification is on another account, how can it be on another if I have one main account? From the bottom of the photo you can see that I used to get this badge",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "<@1073531265095061605> do you know this ?",
+    "answer": "<@1355435261999190066> hey man,is this fake or real i saw many people post about this but i can't see it on my billions wallet dashboard."
+  },
+  {
+    "question": "In the future, during the distribution, will I pass and meet the criteria for distribution? Will I be illegible?",
+    "answer": "Also PoH has been removed for everyone so you can't get that anymore"
+  },
+  {
+    "question": "I did that Or do I have to start everything from the beginning again?",
+    "answer": "You must copy the entire link without leaving any spaces. Please copy the correct address again and redo it."
+  },
+  {
+    "question": "How to resolve this issue pls   I have uninstal, update, clear cache but the error still persist",
+    "answer": "This may be a temporary system issue. Try refreshing the page, clearing cache, or waiting for the next update from the team."
+  },
+  {
+    "question": "How about on PC?",
+    "answer": "How to resolve this issue pls   I have uninstal, update, clear cache but the error still persist"
+  },
+  {
+    "question": "What do you mean sync with the Wallet, why do you want to sync?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "Pleas anyone can support?!",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Did the team handle this matter?",
+    "answer": "Same thing happen to me , i already verified my tria last january, then last tuesday it reverted to verify again, not even the admin can help me"
+  },
+  {
+    "question": "have you updated the application?",
+    "answer": "Pleas anyone can support?!"
+  },
+  {
+    "question": "Hey guys, just have an issue, I have the billions supermask role but the nft is in a wallet that is not connected to the website, the website is connected with may other wallet, when trying to login using the wallet, it created another account, how to link the wallet to the my account , ?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "I'm in the same situation, but what should I do?",
+    "answer": "team is handling this in ticket.."
+  },
+  {
+    "question": "can you describe what exactly your issue is so that I can farward it to team",
+    "answer": "I'm in the same situation, but what should I do?"
+  },
+  {
+    "question": "Is it ok if I send the nft to the main wallet linked to my account and regain the role ?",
+    "answer": "for now there is no option to link a wallet to your existing account. wait for any updates on this."
+  },
+  {
+    "question": "How do I get scouter role boss? Pls check my page. One of my post has about 10k views for billions. I scouted for someone who got sog , yet I haven’t been given 🥺",
+    "answer": "for now there is no option to link a wallet to your existing account. wait for any updates on this."
+  },
+  {
+    "question": "<@1351868084331221043>  could you give us an answer?",
+    "answer": "I'm experiencing this issue, while trying to verify"
+  },
+  {
+    "question": "Please I have been trying to create and claim my agent credentials, but after generating the Link, it keeps telling me invalid link, any solution?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "can we do agent verification on pc? @everyone",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "why in my web the comunity reward not display ? i am not eligible sir ?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "I paid $25 but didn't receive the premium badge. Can you help? You can see the transaction on EtherScan: 0xf36cbb2497f8fadf245fd1182e0c68d672b5ba760309a566bc62dc05871b323c Family can you help me with this problem?   <@1015027893820194886> <@1351868084331221043> <@570638177401045002> <@1311378352048705696> <@1331310642854105140><@435658674334203924> <@937702343309418548><@1397542562041954318> <@838797770532978748>",
+    "answer": "My problem is still not solved. Who can help? <@1015027893820194886> <@1351868084331221043> <@570638177401045002> <@435658674334203924> <@1311378352048705696> <@1331310642854105140> <@937702343309418548>"
+  },
+  {
+    "question": "why I do not have community register？？？",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "who can help me ? please",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Where is the Support  mods???  My problem still not solved!!!",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "What was the your issue mate?",
+    "answer": "Where is the Support  mods???  My problem still not solved!!!"
+  },
+  {
+    "question": "But I've seen a lot of people sharing screenshots on Twitter showing that the community register is now open to claim rewards and there's a 13-day countdown. Dude, do you have this?",
+    "answer": "because its not open yet"
+  },
+  {
+    "question": "How does one that registered with email connect wallet to billions app? I have two supermask NFT’s I minted on mint day but my wallet is not connected to Billions app cause I initially used email for verification. Will this affect me ?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "Can I kindly get a response to this please",
+    "answer": "How does one that registered with email connect wallet to billions app? I have two supermask NFT’s I minted on mint day but my wallet is not connected to Billions app cause I initially used email for verification. Will this affect me ?"
+  },
+  {
+    "question": "I'll do it in my GF documents though ? And it's your fault why the email and wallet address aren't connected right ? Why not bother on fixing it on the right way SIR? <@1073531265095061605>",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "can you help me with this?",
+    "answer": "There is still no accurate information; it's best to wait for further information and updates from the project."
+  },
+  {
+    "question": "Have you updated to the latest version?",
+    "answer": "can you help me with this?"
+  },
+  {
+    "question": "how to update bro? im using web",
+    "answer": "Have you updated to the latest version?"
+  },
+  {
+    "question": "Wallet changing option, can we do that on Billions?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  },
+  {
+    "question": "GUYS MY TWITER GOT SUSPENDED SHOULD I WORRIE FOR THE DROP OR WHAT SHOULD I DO NEXT?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "I appealed but they rejected and my twiter got susspended...  I mean i can open a new one and add it in billions but i asked will the suspended acc affect my billions airdrop?",
+    "answer": "Go ahead and appeal, buddy. It's your account, so you should manage your interactions yourself. Nobody can help you with this except you appealing the decision."
+  },
+  {
+    "question": "Let me put it in the simplest way for you to understand the question. How can you receive reward for NFT when Billions don’t know you have the NFT.  They don’t know you have the NFT because your wallet with the NFT inside is not connected to the billions application. Do you understand now sir?",
+    "answer": "They'll let you choose any wallet you like when you receive the reward, so don't make things too complicated, my friend."
+  },
+  {
+    "question": "what do they mean by unregistered power will expire,how do you register please ?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "12 days from now is it not 24?  is Billions really coming through Q1?",
+    "answer": "I just saw lots of people share this   <@699920030980112433>"
+  },
+  {
+    "question": "Thank you for this response sir, it clarifies a lot. So now, my final question is does the bot know the number of NFT’s a particular Human holds. Like id I have 3 Supermasks and 2 genesis NFT’s. Or there is no point holding more than one sir?",
+    "answer": "If you've verified on the Discord bot, then the data there is confirmed."
+  },
+  {
+    "question": "I didnt ask to handle my x suspended account  I asked:  1 is that a problem for the billions airdrop?  2 can i add the new twiter and be okay?",
+    "answer": "There is currently no information about the reward for x, I cannot guarantee that, but you will have to handle your temporarily suspended account yourself."
+  },
+  {
+    "question": "Will the og role CV ever be reviewed before tge or not?????",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "My human credential has expired in the app, do I have to re-verify?",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "Then what is the prblm..if u got it ? 😅",
+    "answer": "hello please I have aan issue with my premium payment. I made payment for premium but it took my money but says I have got premium. How do I ifix this pls"
+  },
+  {
+    "question": "I successfully invited 2 friends and already have the Basic badge, so why haven't my points shown up yet?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Whyyyy?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "You got it the badge or not yet?",
+    "answer": "hello please I have aan issue with my premium payment. I made payment for premium but it took my money but says I have got premium. How do I ifix this pls"
+  },
+  {
+    "question": "My Tria card wasn't processed through the Billions website, but I've actually already processed it. This is preventing me from verifying my Tria card on Billions. Do you have any suggestions on how to help me?",
+    "answer": "There is still no accurate information; it's best to wait for further information and updates from the project."
+  },
+  {
+    "question": "You can help me? <@1015027893820194886>",
+    "answer": "I paid $25 but didn't receive the premium badge. Can you help? You can see the transaction on EtherScan: 0xf36cbb2497f8fadf245fd1182e0c68d672b5ba760309a566bc62dc05871b323c Family can you help me with this problem?   <@1015027893820194886> <@1351868084331221043> <@570638177401045002> <@1311378352048705696> <@1331310642854105140><@435658674334203924> <@937702343309418548><@1397542562041954318> <@838797770532978748>"
+  },
+  {
+    "question": "What's the latest update you currently have?",
+    "answer": "I can't update App  I clicked “Update Now” and goes to playstore but there's no update option only Open.  And then I uninstalled and reinstalled but it still doesn't work"
+  },
+  {
+    "question": "Hello. I linked (Email ownership) another email address to my Billions account (different from the one I use to log in) because my main email address has been compromised. Can I log into my account using my new linked email address? Or is there a way to change the email address I use to log into my account? Thank you for your reply.",
+    "answer": "Try logging out and logging in again. If the problem continues, clear your browser/app cache or try another device."
+  },
+  {
+    "question": "Has anyone answered this yet?",
+    "answer": "what do they mean by unregistered power will expire,how do you register please ?"
+  },
+  {
+    "question": "So i should not delete last twiter acc from the app and add another? Should i still keep the old one?",
+    "answer": "I've already told you, there's still no information on that, and I can't be sure if it's possible to resolve it for the reward, so I can't answer that question. You can ask a moderator to help you with this question."
+  },
+  {
+    "question": "U have nfc in ur passport ?",
+    "answer": "I am facing this issu any mod tell me solution <@1203181714424463371>"
+  },
+  {
+    "question": "Here in dc?",
+    "answer": "I have submitted my CV many times. Will this cause any problem <@435658674334203924> <@1311378352048705696> <@1331310642854105140> <@1073531265095061605>"
+  },
+  {
+    "question": "Why its showing verify again after this upgrade   I have verified it before",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "Just for reconfirmation purposes   It's not necessary for ones roles to appear on the DC credentials  As long as ones DC id is correct?",
+    "answer": "Make sure your app is updated"
+  },
+  {
+    "question": "Bangladesh passport not working for KYC but how ? <@1351868084331221043> <@1015027893820194886>",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Does ot has NFC chip?",
+    "answer": "Bangladesh passport not working for KYC but how ? <@1351868084331221043> <@1015027893820194886>"
+  },
+  {
+    "question": "Is it giving you any error or what exactly?",
+    "answer": "Hello, please help me figure this out. I have a wallet. tria but for some reason it doesn't work"
+  },
+  {
+    "question": "<@1073531265095061605> <@1015390680463450112>  Why is the description of the linked application in the browser and apk different?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "<@1015390680463450112> <@1015027893820194886>  , I purchased the premium badge after verification with my passport. Does it mean it's a waste of money for doing that... Or anything else attached to the premium badge? Cos rn I'm feeling a little bad bout that.",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "<@1015390680463450112> <@1015027893820194886> If I delete my X credential, can I reconnect? Because the X account was previously suspended.",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "When you bought it? I mean just now?",
+    "answer": "For Premium badge , I paid 25 dollars but not received any vouchers for redeem !! please help  <@1073531265095061605> <@1015027893820194886> <@1351868084331221043> <@1015390680463450112>  I have brought this up but it seems no body i replying. I need help"
+  },
+  {
+    "question": "Can you share the txn plz",
+    "answer": "No like 5 to 7 hours ago. I paid through meta mask. Bnb chain and i have the trx hash"
+  },
+  {
+    "question": "What's your issue exactly?",
+    "answer": "guys u are ignoring my problem atleast reply.."
+  },
+  {
+    "question": "is it giving you any error?",
+    "answer": "Guys I have not been able to login with my email  Pls can someone tell me what I need to do   It has been close to 5 days now"
+  },
+  {
+    "question": "<@1015390680463450112> Bro, do you know why my data hasn't been updated?",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "How long does it take for Agent to be verified",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Apart from using a passport, what other methods can be used for verification?",
+    "answer": "Make sure you complete the verification steps in the app. If verification fails, try again with good lighting, stable internet, and the same account used previously."
+  },
+  {
+    "question": "How do I get pass this <@1015390680463450112>",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "Hi Billions support team how can I get back the expired credentials ? Pls help thank you",
+    "answer": "This question appears to be about using the platform. Please check the official documentation or support channel for the most accurate instructions."
+  },
+  {
+    "question": "hi everyone, Where can I connect my Web3 wallet?",
+    "answer": "Usually you can connect your wallet from the account settings. Click 'Connect Wallet', choose your wallet provider (like MetaMask), approve the request, and refresh the page."
+  }
+]
